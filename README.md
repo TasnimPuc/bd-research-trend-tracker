@@ -1,5 +1,7 @@
 # bd-research-trend-tracker
 
+![repo health](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/TasnimPuc/bd-rooftop-solar-calculator/main/.github/health/badge.json)
+
 A dashboard of research trends for Bangladeshi universities, built from **OpenAlex** (CC0 open scholarly data). A GitHub Actions job refreshes the data every week. The site is static (GitHub Pages) and its UI is in Bengali.
 
 **Live:** `https://<user>.github.io/bd-research-trend-tracker/`
