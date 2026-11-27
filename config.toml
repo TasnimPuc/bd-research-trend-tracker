@@ -11,5 +11,5 @@ detail_top = 40           # per-university field breakdown for the N largest
 
 [authors]
 # OpenAlex author IDs (A...) or ORCID iDs. Example: ["A5023888391", "0000-0002-1825-0097"]
-ids = []
+ids = ["pxs4hNu1wcUm8YiEaCQYkK"]
 recent_works = 8
