@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>বাংলাদেশের গবেষণা প্রবণতা — OpenAlex</title>
+  <meta name="description" content="Research output trends of Bangladeshi universities: publications per year, open access, fields, rising subfields, partner countries and an author tracker (OpenAlex data).">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>📚 বাংলাদেশের গবেষণা প্রবণতা</h1>
+  <p class="muted">বিশ্ববিদ্যালয়ভিত্তিক প্রকাশনা, ওপেন অ্যাক্সেস, গবেষণার ক্ষেত্র ও দ্রুত বাড়তে থাকা বিষয় · উৎস: OpenAlex (CC0) · <span id="upd">লোড হচ্ছে…</span></p>
+</header>
+<main>
+  <div class="stats" id="stats"></div>
+  <div class="card"><h2>বছরভিত্তিক প্রকাশনা (বাংলাদেশি প্রতিষ্ঠানের অন্তত একজন লেখক)</h2><div id="cYears"></div>
+    <p class="small muted">ধূসর বার = চলতি বছর (আংশিক; OpenAlex-এ সূচিভুক্তি দেরিতে হয়)।</p></div>
+  <div class="card"><h2>ওপেন অ্যাক্সেস অংশ (%)</h2><div id="cOA"></div></div>
+  <div class="card wide"><h2>গবেষণার ক্ষেত্র — বছরে প্রকাশনা</h2>
+    <div id="fieldSel" class="small"></div>
+    <div id="cFields"></div></div>
+  <div class="card"><h2>🚀 দ্রুত বাড়ছে এমন উপ-ক্ষেত্র <span class="small muted" id="risingWin"></span></h2><div id="cRising"></div></div>
+  <div class="card"><h2>🤝 সহযোগী দেশ <span class="small muted" id="partWin"></span></h2><div id="cPartners"></div></div>
+  <div class="card wide"><h2>বিশ্ববিদ্যালয় <span class="small muted">(সারিতে ক্লিক করুন · কলাম শিরোনামে ক্লিক = সাজান)</span></h2>
+    <input id="q" placeholder="খুঁজুন… (যেমন: Dhaka, BUET, Chittagong)" style="width:100%;margin-bottom:8px">
+    <div class="tablewrap"><table id="tbl"></table></div></div>
+  <div class="card"><h2 id="uName">—</h2><div id="cUYears"></div><p class="small muted" id="uMeta"></p></div>
+  <div class="card"><h2>প্রধান ক্ষেত্র</h2><div id="cUFields"></div></div>
+  <div class="card wide" id="authorsCard" hidden><h2>👤 লেখক ট্র্যাকার</h2><div class="authors" id="authors"></div></div>
+</main>
+<footer class="small muted">
+  গণনা OpenAlex-এর সার্ভার-সাইড group_by থেকে; একটি প্রকাশনা একাধিক প্রতিষ্ঠানে গণ্য হতে পারে। প্রতিষ্ঠান-নাম ও সংযুক্তি OpenAlex-এর মিলানো তথ্য — ভুল থাকলে OpenAlex-এ সংশোধনের অনুরোধ করুন।
+  · <a href="https://openalex.org/">OpenAlex</a> · ডেটা সাপ্তাহিক হালনাগাদ (GitHub Actions)
+</footer>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

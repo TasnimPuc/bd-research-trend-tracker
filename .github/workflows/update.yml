@@ -1,0 +1,41 @@
+# Move this file to .github/workflows/update.yml
+# Weekly OpenAlex refresh -> docs/data/*.json. Needs repo secret OPENALEX_API_KEY (free: openalex.org/settings/api).
+name: update
+on:
+  schedule: [{cron: "17 2 * * 1"}]        # Monday 02:17 UTC (08:17 BD)
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "steps to run (blank = all): national fields rising universities authors"
+        required: false
+        default: ""
+permissions:
+  contents: write
+  actions: write                           # keep-alive below
+concurrency: {group: update, cancel-in-progress: false}
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -r requirements.txt
+      - name: fetch
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          if [ -z "$OPENALEX_API_KEY" ]; then echo "::error::Add repo secret OPENALEX_API_KEY"; exit 1; fi
+          if [ -n "$ONLY" ]; then python -m src.pipeline --only $ONLY; else python -m src.pipeline; fi
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet || git commit -m "data: OpenAlex refresh $(date -u +%F)"
+          git push
+      - name: keep scheduled workflow alive (GitHub disables crons after 60 days without commits)
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/update.yml/enable" || true

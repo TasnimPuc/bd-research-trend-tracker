@@ -1,0 +1,15 @@
+# bd-research-trend-tracker settings (OpenAlex)
+[openalex]
+country = "bd"            # ISO-2, lower case
+first_year = 2000         # national series starts here
+field_years = 10          # field-by-year matrix covers the last N years (incl. current)
+window = 3                # rising subfields: last N complete years vs the N before
+min_subfield_works = 40   # ignore tiny subfields in the "rising" list
+institution_types = ["education"]
+min_works = 200           # universities with fewer OpenAlex works are not listed
+detail_top = 40           # per-university field breakdown for the N largest
+
+[authors]
+# OpenAlex author IDs (A...) or ORCID iDs. Example: ["A5023888391", "0000-0002-1825-0097"]
+ids = []
+recent_works = 8
