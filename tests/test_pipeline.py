@@ -135,4 +135,9 @@ def test_run_writes_files(tmp_path, monkeypatch):
     for n in ["national", "fields", "rising", "universities", "authors", "meta"]:
         assert (tmp_path / f"{n}.json").exists()
     assert meta["partial_year"] == 2026 and meta["last_run"]["calls"] > 10
-    assert json.loads((tmp_path / "authors.json").read_text()) == []      # no ids configured
+
+
+
+    authors = json.loads((tmp_path / "authors.json").read_text())
+    assert isinstance(authors, list)                                       # depends on ids in config.toml
+    assert all(a["id"] and "recent" in a for a in authors)
