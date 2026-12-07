@@ -1,20 +1,21 @@
 # Repo health: [TasnimPuc/bd-research-trend-tracker](https://github.com/TasnimPuc/bd-research-trend-tracker)
 
-**Score 54/100 · grade D**  
-![health](https://img.shields.io/badge/health-54%2F100-orange)  
-_2026-11-30T04:44Z · window 90 days · 21 API calls_
+**Score 55/100 · grade D**  
+![health](https://img.shields.io/badge/health-55%2F100-yellow)  
+_2026-12-07T04:43Z · window 90 days · 21 API calls_
 
 | Area | Score | |
 |---|---:|---|
-| Activity | 20.9/25 | `████████░░` |
+| Activity | 21.5/25 | `█████████░` |
 | Community files | 10/20 | `█████░░░░░` |
 | Issue/PR responsiveness | 10/20 | `█████░░░░░` |
-| CI & dependency updates | 10.9/15 | `███████░░░` |
+| CI & dependency updates | 11.1/15 | `███████░░░` |
 | Releases | 0/10 | `░░░░░░░░░░` |
 | Bus factor | 2/10 | `██░░░░░░░░` |
 
 ## Findings
 
+- 🟠 Bus factor 1: one person made most commits this year.
 - 🟡 Missing contributing.
 - 🟡 Missing code of conduct.
 - 🟡 Missing issue template.
@@ -27,10 +28,10 @@ _2026-11-30T04:44Z · window 90 days · 21 API calls_
 
 | Signal | Value |
 |---|---|
-| Stars / forks | 0 / 0 |
+| Stars / forks | 0 / 1 |
 | Language · licence | Python · MIT |
 | Days since last push | 0.06 |
-| Commits (90 d / 365 d) | 9 / 9 |
+| Commits (90 d / 365 d) | 11 / 11 |
 | Active authors (90 d / 365 d) | 1 / 1 |
 | Bus factor (50% of commits, 365 d) | 1 |
 | Open issues · stale (>180 d) | 0 · 0 |
@@ -38,7 +39,7 @@ _2026-11-30T04:44Z · window 90 days · 21 API calls_
 | Median days to close issue (180 d) | — |
 | Open PRs · merged (90 d) | 0 · 0 |
 | Median days to merge PR (180 d) | — |
-| Workflows · CI success (last 17 runs) | 4 · 82% |
+| Workflows · CI success (last 21 runs) | 4 · 86% |
 | Dependency bot | — |
 | Releases · last · median gap | 0 · — · — |
 

@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/bd-research-trend-tracker",
     "url": "https://github.com/TasnimPuc/bd-research-trend-tracker",
-    "generated": "2026-11-30T04:44Z",
+    "generated": "2026-12-07T04:43Z",
     "window_days": 90,
     "description": "Research trend dashboard for Bangladeshi universities from OpenAlex \u2014 publications per year, open access, fields, rising subfields, partner countries, university ranking & author tracker. Weekly auto-update.",
     "topics": [
@@ -22,12 +22,12 @@
     "language": "Python",
     "license": "MIT",
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "created": "2026-11-27T10:08:17Z",
-    "pushed": "2026-11-30T03:21:06Z",
+    "pushed": "2026-12-07T03:19:04Z",
     "days_since_push": 0.06,
-    "commits_window": 9,
-    "commits_year": 9,
+    "commits_window": 11,
+    "commits_year": 11,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -58,8 +58,8 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 4,
-    "ci_runs": 17,
-    "ci_success_rate": 0.824,
+    "ci_runs": 21,
+    "ci_success_rate": 0.857,
     "releases": 0,
     "last_release": null,
     "days_since_release": null,
@@ -67,11 +67,11 @@
     "api_calls": 21
   },
   "health": {
-    "score": 54,
+    "score": 55,
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 20.9,
+        "score": 21.5,
         "max": 25
       },
       "community": {
@@ -83,7 +83,7 @@
         "max": 20
       },
       "ci": {
-        "score": 10.9,
+        "score": 11.1,
         "max": 15
       },
       "releases": {
@@ -96,6 +96,10 @@
       }
     },
     "findings": [
+      {
+        "severity": "medium",
+        "text": "Bus factor 1: one person made most commits this year."
+      },
       {
         "severity": "low",
         "text": "Missing contributing."
