@@ -1,15 +1,15 @@
 # Repo health: [TasnimPuc/bd-research-trend-tracker](https://github.com/TasnimPuc/bd-research-trend-tracker)
 
-**Score 55/100 · grade C**  
-![health](https://img.shields.io/badge/health-55%2F100-yellow)  
-_2026-12-14T05:14Z · window 90 days · 21 API calls_
+**Score 56/100 · grade C**  
+![health](https://img.shields.io/badge/health-56%2F100-yellow)  
+_2026-12-21T04:20Z · window 90 days · 21 API calls_
 
 | Area | Score | |
 |---|---:|---|
-| Activity | 22.1/25 | `█████████░` |
+| Activity | 22.6/25 | `█████████░` |
 | Community files | 10/20 | `█████░░░░░` |
 | Issue/PR responsiveness | 10/20 | `█████░░░░░` |
-| CI & dependency updates | 11.3/15 | `████████░░` |
+| CI & dependency updates | 11.4/15 | `████████░░` |
 | Releases | 0/10 | `░░░░░░░░░░` |
 | Bus factor | 2/10 | `██░░░░░░░░` |
 
@@ -31,7 +31,7 @@ _2026-12-14T05:14Z · window 90 days · 21 API calls_
 | Stars / forks | 0 / 1 |
 | Language · licence | Python · MIT |
 | Days since last push | 0.05 |
-| Commits (90 d / 365 d) | 13 / 13 |
+| Commits (90 d / 365 d) | 15 / 15 |
 | Active authors (90 d / 365 d) | 1 / 1 |
 | Bus factor (50% of commits, 365 d) | 1 |
 | Open issues · stale (>180 d) | 0 · 0 |
@@ -39,7 +39,7 @@ _2026-12-14T05:14Z · window 90 days · 21 API calls_
 | Median days to close issue (180 d) | — |
 | Open PRs · merged (90 d) | 0 · 0 |
 | Median days to merge PR (180 d) | — |
-| Workflows · CI success (last 25 runs) | 4 · 88% |
+| Workflows · CI success (last 29 runs) | 4 · 90% |
 | Dependency bot | — |
 | Releases · last · median gap | 0 · — · — |
 
